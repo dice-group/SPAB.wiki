@@ -1,3 +1,3 @@
 ### SPAB wiki
 
-* [[Jena query parsing]]
+* [[How are ARQ and SPARQL queries parsed in Apache Jena?|Jena query parsing]]
