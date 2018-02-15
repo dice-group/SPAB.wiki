@@ -3,6 +3,19 @@
 Using [JavaCC](https://javacc.org/).
 
 ```java
+import org.apache.jena.query.Query;
+import org.apache.jena.query.QueryFactory;
+import org.apache.jena.query.Syntax;
+import org.apache.jena.sparql.lang.ParserARQ;
+import org.apache.jena.sparql.lang.ParserSPARQL10;
+import org.apache.jena.sparql.lang.ParserSPARQL11;
+import org.apache.jena.sparql.lang.SPARQLParser;
+import org.apache.jena.sparql.lang.SPARQLParserRegistry;
+import org.apache.jena.sparql.lang.arq.ARQParser;
+import org.apache.jena.sparql.lang.sparql_10.SPARQLParser10;
+import org.apache.jena.sparql.lang.sparql_11.SPARQLParser11;
+```
+```java
 // QueryFactory.create
 String queryString = "SELECT ?s WHERE {?s ?p ?o}";
 QueryFactory.create(queryString);
