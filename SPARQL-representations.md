@@ -8,3 +8,7 @@
 
 * [ARQ documentation](http://jena.apache.org/documentation/query/index.html)
 * [Query on GitHub](https://github.com/apache/jena/blob/master/jena-arq/src/main/java/org/apache/jena/query/Query.java)
+
+## SPIN - SPARQL Inferencing Notation
+
+* [SPIN website](http://spinrdf.org/)
