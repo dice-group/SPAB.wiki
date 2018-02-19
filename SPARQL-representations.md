@@ -12,3 +12,4 @@
 ## SPIN - SPARQL Inferencing Notation
 
 * [SPIN website](http://spinrdf.org/)
+* [W3C submission](https://www.w3.org/Submission/2011/02/)
