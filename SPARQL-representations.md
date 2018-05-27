@@ -3,6 +3,7 @@
 * [W3C: SPARQL 1.1 Overview](https://www.w3.org/TR/sparql11-overview/#contents)
 * [W3C: SPARQL 1.1 Query Language](https://www.w3.org/TR/sparql11-query/#contents)
   * [Grammar (EBNF)](https://www.w3.org/TR/sparql11-query/#sparqlGrammar)
+* [SPARQL railroad diagram](http://bottlecaps.de/rr/)
 
 ## ARQ - A SPARQL Processor for Jena
 
