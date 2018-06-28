@@ -1,5 +1,9 @@
 # Changes
 
+## 0.0.6-SNAPSHOT
+
+* Changed to hierachical-sequential generation of regular expressions to meet SPARQL grammar
+
 ## 0.0.2-SNAPSHOT
 
 * Removed SPIN representation as graph
