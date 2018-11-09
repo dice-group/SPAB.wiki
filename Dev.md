@@ -6,3 +6,4 @@ Notes for developers
   Do not overwrite running jar.
 * `ssh [USER]@[VM].cs.upb.de`
 * `screen -r SPAB-webdemo`
+* `java -jar ./SPAB-[...]-dependencies.jar 8080`
