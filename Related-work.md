@@ -1,4 +1,4 @@
-SPARQL Benchmarks
+## Triplestore Benchmarks using SPARQL queries
 
 * **BSBM** - Berlin SPARQL Benchmark  
   Defines a suite of benchmarks for comparing system performance  
@@ -18,5 +18,6 @@ SPARQL Benchmarks
 * **SPAB**  
   SPARQL Benchmark Query Generalization  
   https://github.com/dice-group/SPAB
-* An Evaluation of Triplestore Benchmarks  
+* **Triplestore-Benchmarks**  
+  An Evaluation of Triplestore Benchmarks  
   https://github.com/dice-group/triplestore-benchmarks
