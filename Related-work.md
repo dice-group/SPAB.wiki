@@ -12,6 +12,11 @@ SPARQL Benchmarks
 * **LSQ**  
   A Linked Dataset describing SPARQL queries extracted from the logs of a variety of prominent public SPARQL endpoints  
   https://aksw.github.io/LSQ/
+* **Mighty Storage Challenge**  
+  MOCHA2018 – ESWC 2018  
+  https://project-hobbit.eu/challenges/mighty-storage-challenge2018/
 * **SPAB**  
   SPARQL Benchmark Query Generalization  
   https://github.com/dice-group/SPAB
+* An Evaluation of Triplestore Benchmarks  
+  https://github.com/dice-group/triplestore-benchmarks
