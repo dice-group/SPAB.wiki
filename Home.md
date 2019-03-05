@@ -4,6 +4,13 @@
 
 * [[Changes]]
 
+### Branches
+
+* **master** The main branch
+* **feasible** Additional code to analyze [FEASIBLE](https://github.com/dice-group/feasible) results
+* **grammar** (Tmp) approach to parse SPARQL grammar rules
+* **webdemo** Web demo interface
+
 ## SPARQL, Grammars, and Parsing
 
 * [[SPARQL representations]]
