@@ -7,6 +7,7 @@
 ### Branches
 
 * **master** The main branch
+* **experiments** Files to parse and compare experiment results
 * **feasible** Additional code to analyze [FEASIBLE](https://github.com/dice-group/feasible) results
 * **grammar** (Tmp) approach to parse SPARQL grammar rules
 * **webdemo** Web demo interface
