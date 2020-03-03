@@ -1,5 +1,7 @@
 # SPAB wiki
 
+For a tree-based approach, see https://github.com/dice-group/LsqSpinToArff
+
 ## SPAB
 
 * [[Changes]]
